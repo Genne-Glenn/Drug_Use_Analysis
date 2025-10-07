@@ -24,7 +24,7 @@ import re
 
 
 #Global Variables will be created here and then the streamlit function used later for interaction
-Raw_df=pd.read_excel("/Users/genneglenn/PycharmProjects/PythonProject/LONG_ESSAY/nhis_claims_final data.xlsx")
+Raw_df=pd.read_excel("nhis_claims_final data.xlsx")
 
 Raw_df_head=Raw_df.head(20)
 
